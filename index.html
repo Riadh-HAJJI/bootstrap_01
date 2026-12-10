@@ -23,8 +23,12 @@
       <p>Créer sa première page avec Bootstrap 5. Aucun niveau demandé : il suffit de connaître les bases du HTML.</p>
       <p class="text-secondary">Mercredi à 14 h, salle B12.</p>
       <a class="btn btn-primary me-2 mb-2" role="button" href="connexion.html">Se connecter</a>
-      <button type="button" class="btn btn-outline-primary mb-2">Voir le programme</button>
-      <div id="programme">
+      <button type="button" class="btn btn-outline-primary mb-2" 
+      data-bs-toggle="collapse"  
+      data-bs-target="#programme"
+      aria-expanded="false" 
+      aria-controls="programme">Voir le programme</button>
+      <div id="programme" class="collapse mt-3">
         <ul>
           <li>Installer Bootstrap</li>
           <li>Mettre en forme une page</li>
